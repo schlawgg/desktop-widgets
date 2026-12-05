@@ -1,4 +1,3 @@
-# desktop-widgets
 # Desktop Widgets
 
 macOS-style widgets for the Windows desktop: frosted-glass cards that sit on your wallpaper, show what matters at a glance and stay out of the way.
